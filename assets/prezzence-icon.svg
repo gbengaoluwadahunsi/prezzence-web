@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Prezzence">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7C3AED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5B2CE6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded background with gradient -->
+  <rect width="128" height="128" rx="28" fill="url(#bgGrad)"/>
+
+  <!-- Modern interview/speaking icon -->
+  <g transform="translate(64, 64)">
+    <!-- Speech bubble (interview/communication concept) -->
+    <path d="M -20 -18 Q -28 -18 -28 -10 L -28 8 Q -28 16 -20 16 L 12 16 L 20 24 L 12 16 L 12 16 Q 20 16 20 8 L 20 -10 Q 20 -18 12 -18 L -20 -18 Z" fill="white" opacity="0.92"/>
+
+    <!-- Microphone symbol inside (for AI speaking) -->
+    <circle cx="2" cy="2" r="8" fill="none" stroke="#5B2CE6" stroke-width="2.5" opacity="0.85"/>
+    <circle cx="2" cy="2" r="4" fill="#5B2CE6" opacity="0.85"/>
+    <path d="M 2 6 L 2 12" stroke="#5B2CE6" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>
